@@ -1,0 +1,13 @@
+# --- FastAPI & Database (Core Backend) ---
+fastapi
+uvicorn
+sqlmodel          # For simplified SQLite ORM and Pydantic integration
+python-multipart  # For handling form data (good practice for API)
+
+# --- Voice Functionality (STT/TTS) ---
+SpeechRecognition # Main library for microphone access and STT
+PyAudio           # Required for microphone input in SpeechRecognition
+pyttsx3           # Offline Text-to-Speech library
+
+# --- Utilities ---
+python-dotenv     # For securely managing the .env file and any API keys
